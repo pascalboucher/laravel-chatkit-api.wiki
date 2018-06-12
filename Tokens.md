@@ -1,6 +1,9 @@
 ## Get token
+Generally, you won't need to generate the bearer token manually since it's handle for you automatically when authenticating with the `withUser` method.
 
-Sometimes, it can be handy to access the token directly especially when working with Chatkit Client SDKs.
+But sometimes, it can be handy to access the token directly especially when working with the Chatkit Client SDKs.
+
+So for those moments, you can use the following.
 
 ```
 @param  string $userId
