@@ -35,7 +35,7 @@ Route::get('chatkit/api/get-user', function () {
 ## Contents
 
 - [Users](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users)
-  - [Creating a User (sudo)](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users#creating-a-user-sudo)
+  - [Creating a User](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users#creating-a-user-sudo)
   - [Batch Creating Users](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users#batch-creating-users-sudo)
   - [Get User](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users#get-user)
   - [Get Users](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Users#get-users)
