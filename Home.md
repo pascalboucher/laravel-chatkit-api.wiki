@@ -82,6 +82,8 @@ Route::get('chatkit/api/get-user', function () {
   - [Get Cursors by User](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Cursors#get-cursors-by-user) 
   - [Get Cursors by Room](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Cursors#get-cursors-by-room)
 
+[Tokens](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Tokens)
+
 [Caching](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Caching)
 
 [Middlewares](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Middlewares)
