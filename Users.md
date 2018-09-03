@@ -227,6 +227,10 @@ $rooms = $user->rooms()->joinable()->get();
 **Example** 
 
 ```
+// User ID in request must match User ID in access token
+
+Chatkit::withUser($userId);
+
 $user = new \Chess\Chatkit\Models\User($userId);
 
 $room = $user->room($roomId)->join();
@@ -245,6 +249,8 @@ $room = $user->room($roomId)->join();
 **Example** 
 
 ```
+// User ID in request must match User ID in access token
+
 $user = new \Chess\Chatkit\Models\User($userId);
 
 $leaved = $user->room($roomId)->leave();
