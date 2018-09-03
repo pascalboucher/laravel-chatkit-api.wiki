@@ -149,12 +149,20 @@ Chatkit::users()->update($userId, $userData);
 **Example** 
 
 ```
+// User ID in request must match User ID in access token
+
+Chatkit::withUser($userId);
+
 $updated = Chatkit::users()->update($userId, [
     'name' => 'Jake',
     'avatar_url' => 'https://imgur.com/img/6987',
     'custom_data' => ['email' => 'jake@example.com']
 ]);
 ```
+
+The user must also have the right set of permission to perform this action. See [Roles & Permissions](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Roles-&-Permissions) for details.
+
+If you want to use only your own policies, you can always use `Chatkit::withSudoUser($userId);` to bypass Chatkit restrictions.
 
 [Api reference](https://docs.pusher.com/chatkit/reference/api#updating-a-user)
 
