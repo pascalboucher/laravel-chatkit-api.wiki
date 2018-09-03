@@ -251,6 +251,8 @@ $room = $user->room($roomId)->join();
 ```
 // User ID in request must match User ID in access token
 
+Chatkit::withUser($userId);
+
 $user = new \Chess\Chatkit\Models\User($userId);
 
 $leaved = $user->room($roomId)->leave();
