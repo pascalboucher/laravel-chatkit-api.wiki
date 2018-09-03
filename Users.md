@@ -108,7 +108,7 @@ The number of users returned is 20.
 ```
 $users = Chatkit::users()->index();
 ```
-OR with Timestamp
+OR with $fromTs
 ```
 $users = Chatkit::users()->index('2018-04-17T14:02:00Z');
 ```
