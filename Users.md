@@ -162,7 +162,13 @@ $updated = Chatkit::users()->update($userId, [
 
 The user must also have the right set of permission to perform this action. See [Roles & Permissions](https://github.com/pascalboucher/laravel-chatkit-api/wiki/Roles-&-Permissions) for details.
 
-If you want to use only your own policies, you can always use `Chatkit::withSudoUser($userId);` to bypass Chatkit restrictions.
+If you want to use only your own policies, you can always use : 
+
+```
+Chatkit::withSudoUser($userId);
+```
+
+to bypass Chatkit restrictions.
 
 [Api reference](https://docs.pusher.com/chatkit/reference/api#updating-a-user)
 
